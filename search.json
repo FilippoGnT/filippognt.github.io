@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\nNo posts yet: first ones coming soon."
-  },
-  {
     "objectID": "disclaimer.html",
     "href": "disclaimer.html",
     "title": "Disclaimer & privacy",
@@ -68,5 +61,12 @@
     "title": "Filippo Gnoato",
     "section": "Master’s thesis",
     "text": "Master’s thesis\nThesis title: summary."
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\nNo posts yet: first ones coming soon."
   }
 ]
