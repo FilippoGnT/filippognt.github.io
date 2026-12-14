@@ -2,6 +2,10 @@
 /.quarto/
 /_site/
 
+# Private notes (chat summaries etc.): never pushed to the public repo.
+# Quarto also skips folders starting with "_", so they are never rendered.
+/_private/
+
 # Keep /_freeze/ committed: it stores the results of your posts' Python code,
 # so the online build doesn't need to rerun it.
 
