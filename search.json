@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\nNo posts yet: first ones coming soon."
+  },
+  {
+    "objectID": "disclaimer.html",
+    "href": "disclaimer.html",
+    "title": "Disclaimer & privacy",
+    "section": "",
+    "text": "All content on this website is for educational and informational purposes only. It reflects my personal opinions and does not represent the views of any current or past employer or institution.\nNothing here is a recommendation to buy, sell or hold any security, derivative or other financial instrument, and nothing here is financial, investment, tax or legal advice. Models and code are simplified illustrations: they may contain errors and are not suitable for trading or risk decisions. Past performance is not indicative of future results. Do your own research and consult a qualified professional before making financial decisions."
+  },
+  {
+    "objectID": "disclaimer.html#not-investment-advice",
+    "href": "disclaimer.html#not-investment-advice",
+    "title": "Disclaimer & privacy",
+    "section": "",
+    "text": "All content on this website is for educational and informational purposes only. It reflects my personal opinions and does not represent the views of any current or past employer or institution.\nNothing here is a recommendation to buy, sell or hold any security, derivative or other financial instrument, and nothing here is financial, investment, tax or legal advice. Models and code are simplified illustrations: they may contain errors and are not suitable for trading or risk decisions. Past performance is not indicative of future results. Do your own research and consult a qualified professional before making financial decisions."
+  },
+  {
+    "objectID": "disclaimer.html#data",
+    "href": "disclaimer.html#data",
+    "title": "Disclaimer & privacy",
+    "section": "Data",
+    "text": "Data\nData used in posts comes from public sources (for example FRED or the ECB Data Portal), which are credited in each post. Some examples use simulated data, and those posts say so."
+  },
+  {
+    "objectID": "disclaimer.html#privacy",
+    "href": "disclaimer.html#privacy",
+    "title": "Disclaimer & privacy",
+    "section": "Privacy",
+    "text": "Privacy\n\nThis site is a static website. It does not use cookies or collect personal data. If you contact me by email, I use your address only to reply.\nContact: you@example.com"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "GN Operation and research",
+    "section": "",
+    "text": "Your introduction goes here.\nRead the blog → About me"
+  },
+  {
+    "objectID": "index.html#latest-posts",
+    "href": "index.html#latest-posts",
+    "title": "GN Operation and research",
+    "section": "Latest posts",
+    "text": "Latest posts\n\n\n\n\nNo posts yet: first ones coming soon."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Filippo Gnoato",
+    "section": "",
+    "text": "A few sentences about who you are and what this blog covers: derivatives pricing, risk management and macroeconomic commentary."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "Filippo Gnoato",
+    "section": "Education",
+    "text": "Education\n\nDegree, University, year\nDegree, University, year"
+  },
+  {
+    "objectID": "about.html#masters-thesis",
+    "href": "about.html#masters-thesis",
+    "title": "Filippo Gnoato",
+    "section": "Master’s thesis",
+    "text": "Master’s thesis\nThesis title: summary."
+  }
+]

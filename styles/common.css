@@ -1,0 +1,40 @@
+/* Post text in a serif font for long-form reading (posts get the `post` body class from
+   posts/_metadata.yml); everything else, including listings and cards, stays sans-serif. */
+body.post main.content p,
+body.post main.content li {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+
+main.content h1, main.content h2, main.content h3 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.hero {
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+  margin: 0.5rem 0 2rem;
+}
+.hero p { font-size: 1.2rem; }
+.hero .btn { margin-right: 0.5rem; margin-top: 0.5rem; }
+
+/* Phones: the blog name is too long for one line next to the menu buttons, so let it wrap onto
+   two balanced lines instead of being cut off with "…" (Quarto's default). */
+@media (max-width: 575.98px) {
+  .navbar-brand {
+    white-space: normal;
+    text-overflow: clip;
+    text-wrap: balance;
+    font-size: 1rem;
+    line-height: 1.2;
+  }
+}
+
+.katex { font-size: 1.05em; }
+
+/* Figures produced by the posts' Python code */
+.cell-output-display img { border-radius: 6px; }
+
+.quarto-title-meta-heading { text-transform: uppercase; letter-spacing: 0.05em; }
