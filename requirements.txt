@@ -1,0 +1,7 @@
+# Python packages for running the code in posts locally.
+# Anaconda already includes all of these. Add any package a post imports.
+jupyter
+numpy
+pandas
+scipy
+matplotlib

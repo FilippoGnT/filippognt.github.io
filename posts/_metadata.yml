@@ -1,0 +1,20 @@
+# Settings applied to every post in this folder.
+author: "Filippo Gnoato"
+# Note: the Python kernel (`jupyter: python3`) must be set in each post's own header;
+# Quarto ignores it here. new_post.py adds it for you.
+title-block-banner: false
+body-classes: post   # used by styles/common.css for the serif post text
+toc: true
+code-fold: show
+fig-dpi: 150
+execute:
+  warning: false
+  message: false
+citation: true
+appendix-cite-as: display
+
+# Comments: create a public GitHub repo, enable Discussions, install the giscus app
+# (https://giscus.app), then uncomment and fill in:
+# comments:
+#   giscus:
+#     repo: YOUR-GITHUB-USERNAME/blog

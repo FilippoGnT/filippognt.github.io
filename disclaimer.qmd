@@ -1,0 +1,27 @@
+---
+title: "Disclaimer & privacy"
+toc: false
+---
+
+## Not investment advice
+
+All content on this website is for **educational and informational purposes only**. It reflects my personal
+opinions and does not represent the views of any current or past employer or institution.
+
+Nothing here is a recommendation to buy, sell or hold any security, derivative or other financial instrument,
+and nothing here is financial, investment, tax or legal advice. Models and code are simplified illustrations: they may
+contain errors and are not suitable for trading or risk decisions. Past performance is not indicative of future results.
+Do your own research and consult a qualified professional before making financial decisions.
+
+## Data
+
+Data used in posts comes from public sources (for example FRED or the ECB Data Portal), which are credited in each post.
+Some examples use simulated data, and those posts say so.
+
+## Privacy
+
+<!-- TODO: update this section if you add analytics, comments or a newsletter -->
+This site is a static website. It does not use cookies or collect personal data.
+If you contact me by email, I use your address only to reply.
+
+Contact: you@example.com <!-- TODO -->

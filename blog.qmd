@@ -1,0 +1,13 @@
+---
+title: "Blog"
+toc: false
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  feed: true
+  fields: [date, title, description, categories, reading-time]
+---

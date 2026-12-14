@@ -1,0 +1,13 @@
+# Quarto build output (GitHub Actions rebuilds the site; don't commit it)
+/.quarto/
+/_site/
+
+# Keep /_freeze/ committed: it stores the results of your posts' Python code,
+# so the online build doesn't need to rerun it.
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+**/*.quarto_ipynb

@@ -1,0 +1,28 @@
+---
+title: "GN Operation and research"
+subtitle: "Derivatives pricing · Risk management · Macro commentary"
+page-layout: full
+title-block-banner: false
+toc: false
+listing:
+  id: recent
+  contents: posts
+  sort: "date desc"
+  type: grid
+  max-items: 6
+  categories: false
+  fields: [image, date, title, description, categories, reading-time]
+  image-placeholder: assets/placeholder.svg
+---
+
+::: {.hero}
+<!-- TODO: replace with one or two sentences of your own introducing the blog -->
+Your introduction goes here.
+
+[Read the blog →](blog.qmd){.btn .btn-primary} [About me](about.qmd){.btn .btn-outline-secondary}
+:::
+
+## Latest posts
+
+::: {#recent}
+:::

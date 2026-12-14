@@ -1,0 +1,59 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "assets/*"   # always copy assets (e.g. the placeholder image used by post cards)
+
+website:
+  title: "GN Operation and research"
+  description: "Derivatives pricing, risk management and macroeconomic commentary by Filippo Gnoato."
+  site-url: "https://filippognt.github.io"   # change this if you add your own domain
+  favicon: assets/favicon.svg
+  open-graph: true
+  twitter-card: true
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: blog.qmd
+        text: Blog
+      - href: about.qmd
+        text: About
+    right:
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS feed
+      - icon: linkedin
+        href: https://www.linkedin.com/   # TODO: your LinkedIn URL
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/FilippoGnT
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Filippo Gnoato"
+    center: "Educational content only, not investment advice. [Disclaimer & privacy](/disclaimer.qmd)"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles/light.scss]
+      dark: [darkly, styles/dark.scss]
+    css: styles/common.css
+    toc: true
+    toc-location: right
+    code-copy: true
+    code-fold: show
+    code-tools: false
+    highlight-style: github
+    html-math-method: katex
+    smooth-scroll: true
+    link-external-newwindow: true
+    fig-align: center
+
+language:
+  listing-page-no-matches: "No posts yet: first ones coming soon."
+
+execute:
+  freeze: auto   # posts are re-run only when you change them; the rendered results are stored in _freeze/

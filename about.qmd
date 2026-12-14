@@ -1,0 +1,31 @@
+---
+title: "Filippo Gnoato"   # shown under your photo
+toc: false
+about:
+  template: trestles
+  image: assets/profile.svg   # TODO: replace with your photo, e.g. assets/profile.jpg
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/   # TODO
+    - icon: github
+      text: GitHub
+      href: https://github.com/FilippoGnT
+    - icon: envelope
+      text: Email
+      href: mailto:you@example.com      # TODO
+---
+
+<!-- TODO: everything below is a placeholder: write it in your own words -->
+
+A few sentences about who you are and what this blog covers:
+derivatives pricing, risk management and macroeconomic commentary.
+
+## Education
+
+- Degree, *University*, year
+- Degree, *University*, year
+
+## Master's thesis
+
+*Thesis title*: summary.
