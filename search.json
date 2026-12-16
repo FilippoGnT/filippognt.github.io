@@ -25,7 +25,7 @@
     "href": "disclaimer.html#privacy",
     "title": "Disclaimer & privacy",
     "section": "Privacy",
-    "text": "Privacy\n\nThis site is a static website. It does not use cookies or collect personal data. If you contact me by email, I use your address only to reply.\nContact: you@example.com"
+    "text": "Privacy\n\nThis site is a static website. It does not use cookies or collect personal data."
   },
   {
     "objectID": "index.html",
@@ -46,21 +46,14 @@
     "href": "about.html",
     "title": "Filippo Gnoato",
     "section": "",
-    "text": "A few sentences about who you are and what this blog covers: derivatives pricing, risk management and macroeconomic commentary."
+    "text": "I am a quantitative finance graduate with a background in economics and mathematics. My primary interests lie in derivatives pricing and risk management, in particular the valuation of financial instruments and the measurement and control of the risks they carry. This blog collects my projects and notes on these subjects, together with occasional commentary on macroeconomic developments."
   },
   {
     "objectID": "about.html#education",
     "href": "about.html#education",
     "title": "Filippo Gnoato",
     "section": "Education",
-    "text": "Education\n\nDegree, University, year\nDegree, University, year"
-  },
-  {
-    "objectID": "about.html#masters-thesis",
-    "href": "about.html#masters-thesis",
-    "title": "Filippo Gnoato",
-    "section": "Master’s thesis",
-    "text": "Master’s thesis\nThesis title: summary."
+    "text": "Education\n\nMSc in Computational Finance, Department of Mathematics, University of Padua, September 2026\nBSc in Economics, Ca’ Foscari University of Venice, July 2022"
   },
   {
     "objectID": "blog.html",
