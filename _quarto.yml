@@ -25,7 +25,7 @@ website:
         href: blog.xml
         aria-label: RSS feed
       - icon: linkedin
-        href: https://www.linkedin.com/   # TODO: your LinkedIn URL
+        href: https://www.linkedin.com/in/filippo-gnoato-757160231
         aria-label: LinkedIn
       - icon: github
         href: https://github.com/FilippoGnT

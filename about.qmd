@@ -7,7 +7,7 @@ about:
   links:
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/   # TODO
+      href: https://www.linkedin.com/in/filippo-gnoato-757160231
     - icon: github
       text: GitHub
       href: https://github.com/FilippoGnT
