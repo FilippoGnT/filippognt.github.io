@@ -11,21 +11,14 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/FilippoGnT
-    - icon: envelope
-      text: Email
-      href: mailto:you@example.com      # TODO
 ---
 
-<!-- TODO: everything below is a placeholder: write it in your own words -->
-
-A few sentences about who you are and what this blog covers:
-derivatives pricing, risk management and macroeconomic commentary.
+I am a quantitative finance graduate with a background in economics and mathematics.
+My primary interests lie in **derivatives pricing** and **risk management**, in particular the valuation of financial instruments
+and the measurement and control of the risks they carry.
+This blog collects my projects and notes on these subjects, together with occasional commentary on macroeconomic developments.
 
 ## Education
 
-- Degree, *University*, year
-- Degree, *University*, year
-
-## Master's thesis
-
-*Thesis title*: summary.
+- MSc in Computational Finance, *Department of Mathematics, University of Padua*, September 2026
+- BSc in Economics, *Ca' Foscari University of Venice*, July 2022
